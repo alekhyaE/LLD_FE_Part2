@@ -1,0 +1,30 @@
+body {
+  margin: 0;
+  font-family: sans-serif;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+.parent{
+    display: flex;
+    flex:1;
+    text-align: center;
+}
+header,footer{
+    text-align: center;
+    background-color: #333;
+   color:white
+}
+.left-sidebar,.right-sidebar{
+    width: 200px;
+  
+}
+.left-sidebar{
+    background-color: lightpink;
+}
+.right-sidebar{
+    background-color: lightblue;;
+}
+.main-content{
+    flex:1;
+}

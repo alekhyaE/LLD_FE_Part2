@@ -1,0 +1,50 @@
+<!-- Create a simple tabbed interface using Vanilla JavaScript, HTML and CSS. 
+The tabs should switch content when clicked and have a visual indication for the active tab. 
+Design the structure and functionality of these tabs.
+
+Requirements:
+- Create Three tabs labeled "Tab 1," "Tab 2," and "Tab 3".
+- Implement functionality such that clicking on a tab changes the displayed
+content and visibly identifies the active tab.
+- Ensure code readability, modularity, and appropriate comments.
+
+Bonus:
+- Implement a default tab that is active on page load.
+- Consider scalability and discuss how you might handle adding more tabs or 
+content sections dynamically.
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TABS</title>
+    <link rel="stylesheet" href="app.css"></link>
+</head>
+<body>
+    <script src="script.js"></script>
+    <div id="parent">
+        <div class="tab">
+            <div class="tab-title active">
+                Tab1
+            </div>
+            <div class="tab-body active">
+                Tab1 content
+            </div>
+        </div>
+        <div  class="tab">
+            <div class="tab-title">Tab2</div>
+            <div class="tab-body">
+                Tab2 content
+            </div>
+        </div>   
+        <div  class="tab">
+            <div class="tab-title">Tab3</div>
+            <div class="tab-body">
+                Tab3 content
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

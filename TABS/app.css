@@ -1,0 +1,21 @@
+#parent{
+    display: flex;
+  
+}
+.tab-body{
+    
+    display: none;
+}
+.tab-body.active{
+    opacity: 1;
+    display: block;
+}
+.tab-title.active{
+    background-color: grey;
+}
+.tab-title{
+    cursor: pointer;
+}
+.tab{
+    padding: 10px;
+}

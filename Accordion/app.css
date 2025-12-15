@@ -1,0 +1,15 @@
+.body{
+    display: none;
+}
+.body.active{
+    display: block;
+     padding: 10px;
+}
+.title{
+    cursor: pointer;
+   background-color: #f5f5f5;
+    padding: 10px;
+}
+.parent{
+    padding: 10px;
+}
